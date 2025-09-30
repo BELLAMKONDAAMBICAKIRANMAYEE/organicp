@@ -1,0 +1,44 @@
+* {
+    font-family: sans-serif;
+}
+
+#Home {
+    background-image: url('./supermarket-banner-with-food.jpg');
+    width: 98vw;
+    height: 70vh;
+    background-size: cover;
+    background-position: center;
+}
+
+.hcontent h1 {
+    color: white;
+    font-size: 50px;
+    text-shadow: 2px 3px 4px black;
+    ;
+}
+
+/* about */
+.heading {
+    color: green;
+    font-weight: bold;
+    font-size: 50px;
+}
+
+.acontent {
+    background-color: #f06795;
+    padding: 20px;
+}
+
+.acontent h3 {
+    color: white;
+    font-weight: bold;
+}
+
+.acontent p {
+    color: white;
+    font-weight: bold;
+    line-height: 30px;
+}
+.d-block{
+    aspect-ratio: 2/1;
+}
